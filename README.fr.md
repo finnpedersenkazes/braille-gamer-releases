@@ -49,8 +49,7 @@ protégée : on peut couper l'alimentation à tout moment.
 
 ## Une licence par joueur
 
-Sans licence, les deux premiers jeux sont là pour essayer, avec ou sans clé
-USB. Une licence donne à un joueur tous les jeux, sa propre liste de jeux et
+Sans licence, deux jeux sont là pour essayer, avec ou sans clé USB. Une licence donne à un joueur tous les jeux, sa propre liste de jeux et
 son prénom dans le message d'accueil. Elle est faite pour un joueur et une clé
 USB.
 
