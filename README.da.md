@@ -2,8 +2,9 @@
 
 [English](README.md) · [Français](README.fr.md) · Dansk
 
-Spil til et punktdisplay. Braille Gamer gør et punktdisplay og en Raspberry
-Pi 3 til en lille spillekonsol for blinde børn og voksne: otte spil, fra at
+Spil til et punktdisplay. Braille Gamer gør et punktdisplay og en lille
+computer som Raspberry Pi til en spillekonsol for blinde børn og voksne: otte
+spil, fra at
 fange en bold, der falder, og reparere et jernbanespor til at gætte et tal og
 rydde et minefelt.
 
@@ -21,10 +22,15 @@ rydde et minefelt.
 
 ## Det skal du bruge
 
-- En Raspberry Pi 3 med strømforsyning og et microSD-kort.
+- En Raspberry Pi med strømforsyning og et microSD-kort. En Raspberry Pi 3 er
+  nok.
 - Et punktdisplay, der tilsluttes med USB.
 - En USB-nøgle til hver spiller.
 - Kun til installationen: internet, et tastatur og en skærm.
+
+En anden computer med en Debian-baseret Linux burde også virke, men kun
+Raspberry Pi er prøvet, og kun der er kortet beskyttet, så stikket bare kan
+trækkes ud.
 
 ## Installation
 
