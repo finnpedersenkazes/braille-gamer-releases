@@ -47,8 +47,7 @@ protected: the power can be taken away at any time.
 
 ## A licence for each player
 
-Without a licence, the first two games are there to try, with or without a USB
-key. A licence gives a player every game, their own list of games and their
+Without a licence, two games are there to try, with or without a USB key. A licence gives a player every game, their own list of games and their
 name in the greeting. It is made for one player and one USB key.
 
 1. Put the USB key in the device. The device writes the file
