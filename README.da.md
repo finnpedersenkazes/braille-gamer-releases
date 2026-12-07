@@ -19,9 +19,6 @@ rydde et minefelt.
 - **Træk bare stikket ud.** Ingen behøver at lukke enheden ned.
 - **Dansk, engelsk og fransk**, hver med sin punktskrift.
 
-> Den første version er ikke udgivet endnu. Installationskommandoen nedenfor
-> virker fra den første udgivelse.
-
 ## Det skal du bruge
 
 - En Raspberry Pi 3 med strømforsyning og et microSD-kort.
@@ -33,11 +30,11 @@ rydde et minefelt.
 
 1. Skriv Raspberry Pi OS Lite til microSD-kortet med Raspberry Pi Imager. Vælg
    et brugernavn og en adgangskode i indstillingerne, og angiv dit wi-fi.
-2. Start Pi'en, log ind, og skriv dette på én linje (`da` for dansk; `en` eller
-   `fr` for engelsk eller fransk):
+2. Start Pi'en, log ind, og skriv dette på én linje. Det sidste ord er
+   enhedens sprog: `da` for dansk, `en` for engelsk, `fr` for fransk.
 
    ```bash
-   curl -fsSL https://github.com/finnpedersenkazes/braille-gamer-releases/releases/latest/download/install.sh | bash -s -- --autostart --language da
+   curl -f https://www.finnpedersenfrance.com/braille-gamer/install | bash -s da
    ```
 
 3. Når der står `Done`, skriv `sudo reboot`.
@@ -77,8 +74,7 @@ linjernes rækkefølge er listens rækkefølge.
 ## Opdatering
 
 Kør installationskommandoen to gange med `sudo reboot` efter hver: først med
-`--unlock` i stedet for `--autostart --language da`, derefter som den står
-ovenfor.
+`unlock` som det sidste ord, derefter med sproget som ovenfor.
 
 ## Licens
 
