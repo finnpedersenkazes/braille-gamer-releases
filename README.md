@@ -19,9 +19,6 @@ number and clearing a minefield.
 - **Just pull the plug.** Nobody has to shut the device down.
 - **English, French and Danish**, each in its own braille code.
 
-> The first version is not published yet. The install command below works from
-> the first release.
-
 ## What you need
 
 - A Raspberry Pi 3 with its power supply and a microSD card.
@@ -33,11 +30,11 @@ number and clearing a minefield.
 
 1. Write Raspberry Pi OS Lite to the microSD card with Raspberry Pi Imager. In
    its settings, choose a user name and a password and enter your Wi-Fi.
-2. Start the Pi, log in, and type this as one line (`fr` for French; `en` or
-   `da` for English or Danish):
+2. Start the Pi, log in, and type this as one line. The last word is the
+   device's language: `fr` for French, `en` for English, `da` for Danish.
 
    ```bash
-   curl -fsSL https://github.com/finnpedersenkazes/braille-gamer-releases/releases/latest/download/install.sh | bash -s -- --autostart --language fr
+   curl -f https://www.finnpedersenfrance.com/braille-gamer/install | bash -s fr
    ```
 
 3. When it says `Done`, type `sudo reboot`.
@@ -76,7 +73,7 @@ order of the lines is the order of the list.
 ## Updating
 
 Run the install command twice, with `sudo reboot` after each: first with
-`--unlock` in place of `--autostart --language fr`, then as written above.
+`unlock` as the last word, then with the language as written above.
 
 ## Licence
 
