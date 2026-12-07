@@ -3,8 +3,8 @@
 English · [Français](README.fr.md) · [Dansk](README.da.md)
 
 Games to play on a braille display. Braille Gamer turns a braille display and a
-Raspberry Pi 3 into a small games console for blind children and adults: eight
-games, from catching a falling ball and repairing a railway track to guessing a
+small computer such as a Raspberry Pi into a games console for blind children
+and adults: eight games, from catching a falling ball and repairing a railway track to guessing a
 number and clearing a minefield.
 
 - **Nothing to learn.** Plug in the display and the power. There are no menus:
@@ -21,10 +21,15 @@ number and clearing a minefield.
 
 ## What you need
 
-- A Raspberry Pi 3 with its power supply and a microSD card.
+- A Raspberry Pi with its power supply and a microSD card. A Raspberry Pi 3 is
+  enough.
 - A braille display that connects by USB.
 - A USB key for each player.
 - For the installation only: the internet, a keyboard and a screen.
+
+Another computer running a Debian-based Linux should work too, but only the
+Raspberry Pi has been tried, and only there is the card protected so that the
+plug can simply be pulled.
 
 ## Install
 
