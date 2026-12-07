@@ -49,16 +49,19 @@ protégée : on peut couper l'alimentation à tout moment.
 
 ## Une licence par joueur
 
-La clé USB d'un joueur a besoin d'une licence. Une licence est faite pour un
-joueur et une clé USB.
+Sans licence, les deux premiers jeux sont là pour essayer, avec ou sans clé
+USB. Une licence donne à un joueur tous les jeux, sa propre liste de jeux et
+son prénom dans le message d'accueil. Elle est faite pour un joueur et une clé
+USB.
 
-1. Mettre la clé USB dans l'appareil. L'afficheur indique `Pas de licence`, et
-   l'appareil écrit le fichier `Brailleshell/Licence.md` sur la clé.
+1. Mettre la clé USB dans l'appareil. L'appareil écrit le fichier
+   `Brailleshell/Licence.md` sur la clé.
 2. Ouvrir ce fichier sur un ordinateur. Envoyer ses lignes au vendeur, avec le
    prénom du joueur et l'institution.
 3. Vous recevez la licence signée, quelques lignes de texte. Les enregistrer
    dans `Brailleshell/Licence.md` sur la clé, à la place du premier fichier.
-4. Mettre la clé dans l'appareil. Il salue le joueur par son prénom.
+4. Mettre la clé dans l'appareil. Il salue le joueur par son prénom, et tous
+   les jeux sont là.
 
 ## Choisir les jeux d'un joueur
 
