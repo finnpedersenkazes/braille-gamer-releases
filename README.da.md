@@ -47,7 +47,7 @@ strømmen kan tages når som helst.
 
 ## En licens til hver spiller
 
-Uden licens kan de to første spil prøves, med eller uden USB-nøgle. En licens
+Uden licens kan to spil prøves, med eller uden USB-nøgle. En licens
 giver en spiller alle spil, sin egen liste over spil og sit navn i hilsenen.
 Den gælder for én spiller og én USB-nøgle.
 
