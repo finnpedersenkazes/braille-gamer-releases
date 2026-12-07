@@ -1,0 +1,86 @@
+# Braille Gamer
+
+[English](README.md) · Français · [Dansk](README.da.md)
+
+Des jeux à jouer sur un afficheur braille. Braille Gamer fait d'un afficheur
+braille et d'un Raspberry Pi 3 une petite console de jeux pour les enfants et
+les adultes aveugles : huit jeux, d'attraper une balle qui tombe et réparer une
+voie ferrée à deviner un nombre et déminer un terrain.
+
+- **Rien à apprendre.** On branche l'afficheur et l'alimentation. Il n'y a pas
+  de menus : l'afficheur salue le joueur par son prénom, et le premier jeu est
+  à une touche.
+- **Une clé USB par joueur.** La clé contient la licence du joueur, ses jeux,
+  ses réglages et ses records. Plusieurs joueurs partagent un appareil, chacun
+  avec sa clé.
+- **Pour les débutants aussi.** Les jeux les plus simples ne demandent pas de
+  savoir lire. Un accompagnant choisit les jeux que voit chaque joueur.
+- **Les amis peuvent jouer aussi.** Avec un écran ou un téléviseur sur le port
+  HDMI, ce que montre l'afficheur est aussi à l'écran.
+- **On débranche, c'est tout.** Personne n'a besoin d'éteindre l'appareil.
+- **Français, anglais et danois**, chacun dans son code braille.
+
+> La première version n'est pas encore publiée. La commande d'installation
+> ci-dessous fonctionne à partir de la première version.
+
+## Ce qu'il faut
+
+- Un Raspberry Pi 3 avec son alimentation et une carte microSD.
+- Un afficheur braille qui se branche en USB.
+- Une clé USB par joueur.
+- Pour l'installation seulement : Internet, un clavier et un écran.
+
+## Installer
+
+1. Écrire Raspberry Pi OS Lite sur la carte microSD avec Raspberry Pi Imager.
+   Dans ses réglages, choisir un nom d'utilisateur et un mot de passe, et
+   indiquer le Wi-Fi.
+2. Démarrer le Pi, ouvrir une session et taper ceci sur une seule ligne (`fr`
+   pour le français ; `en` ou `da` pour l'anglais ou le danois) :
+
+   ```bash
+   curl -fsSL https://github.com/finnpedersenkazes/braille-gamer-releases/releases/latest/download/install.sh | bash -s -- --autostart --language fr
+   ```
+
+3. Quand il affiche `Done`, taper `sudo reboot`.
+
+Après le redémarrage, les jeux démarrent tout seuls et la carte microSD est
+protégée : on peut couper l'alimentation à tout moment.
+
+## Une licence par joueur
+
+La clé USB d'un joueur a besoin d'une licence. Une licence est faite pour un
+joueur et une clé USB.
+
+1. Mettre la clé USB dans l'appareil. L'afficheur indique `Pas de licence`, et
+   l'appareil écrit le fichier `Brailleshell/Licence.md` sur la clé.
+2. Ouvrir ce fichier sur un ordinateur. Envoyer ses lignes au vendeur, avec le
+   prénom du joueur et l'institution.
+3. Vous recevez la licence signée, quelques lignes de texte. Les enregistrer
+   dans `Brailleshell/Licence.md` sur la clé, à la place du premier fichier.
+4. Mettre la clé dans l'appareil. Il salue le joueur par son prénom.
+
+## Choisir les jeux d'un joueur
+
+L'appareil écrit `Brailleshell/Menu.md` sur une clé qui a sa licence. L'ouvrir
+sur un ordinateur : `[x]` met un jeu dans la liste du joueur, `[ ]` l'enlève,
+et l'ordre des lignes est l'ordre de la liste.
+
+```markdown
+# Menu
+
+- [x] attraper
+- [x] réparer
+- [ ] sauter
+```
+
+## Mettre à jour
+
+Lancer la commande d'installation deux fois, avec `sudo reboot` après chacune :
+d'abord avec `--unlock` à la place de `--autostart --language fr`, puis comme
+elle est écrite ci-dessus.
+
+## Licence
+
+Braille Gamer est un logiciel propriétaire. Copyright (c) 2026 Finn Pedersen.
+Tous droits réservés. Ce dépôt ne contient que les versions publiées.
