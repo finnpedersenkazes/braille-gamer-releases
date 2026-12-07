@@ -20,9 +20,6 @@ voie ferrée à deviner un nombre et déminer un terrain.
 - **On débranche, c'est tout.** Personne n'a besoin d'éteindre l'appareil.
 - **Français, anglais et danois**, chacun dans son code braille.
 
-> La première version n'est pas encore publiée. La commande d'installation
-> ci-dessous fonctionne à partir de la première version.
-
 ## Ce qu'il faut
 
 - Un Raspberry Pi 3 avec son alimentation et une carte microSD.
@@ -35,11 +32,12 @@ voie ferrée à deviner un nombre et déminer un terrain.
 1. Écrire Raspberry Pi OS Lite sur la carte microSD avec Raspberry Pi Imager.
    Dans ses réglages, choisir un nom d'utilisateur et un mot de passe, et
    indiquer le Wi-Fi.
-2. Démarrer le Pi, ouvrir une session et taper ceci sur une seule ligne (`fr`
-   pour le français ; `en` ou `da` pour l'anglais ou le danois) :
+2. Démarrer le Pi, ouvrir une session et taper ceci sur une seule ligne. Le
+   dernier mot est la langue de l'appareil : `fr` pour le français, `en` pour
+   l'anglais, `da` pour le danois.
 
    ```bash
-   curl -fsSL https://github.com/finnpedersenkazes/braille-gamer-releases/releases/latest/download/install.sh | bash -s -- --autostart --language fr
+   curl -f https://www.finnpedersenfrance.com/braille-gamer/install | bash -s fr
    ```
 
 3. Quand il affiche `Done`, taper `sudo reboot`.
@@ -79,8 +77,7 @@ et l'ordre des lignes est l'ordre de la liste.
 ## Mettre à jour
 
 Lancer la commande d'installation deux fois, avec `sudo reboot` après chacune :
-d'abord avec `--unlock` à la place de `--autostart --language fr`, puis comme
-elle est écrite ci-dessus.
+d'abord avec `unlock` comme dernier mot, puis avec la langue, comme ci-dessus.
 
 ## Licence
 
