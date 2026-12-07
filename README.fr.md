@@ -3,8 +3,8 @@
 [English](README.md) · Français · [Dansk](README.da.md)
 
 Des jeux à jouer sur un afficheur braille. Braille Gamer fait d'un afficheur
-braille et d'un Raspberry Pi 3 une petite console de jeux pour les enfants et
-les adultes aveugles : huit jeux, d'attraper une balle qui tombe et réparer une
+braille et d'un petit ordinateur comme le Raspberry Pi une console de jeux pour
+les enfants et les adultes aveugles : huit jeux, d'attraper une balle qui tombe et réparer une
 voie ferrée à deviner un nombre et déminer un terrain.
 
 - **Rien à apprendre.** On branche l'afficheur et l'alimentation. Il n'y a pas
@@ -22,10 +22,15 @@ voie ferrée à deviner un nombre et déminer un terrain.
 
 ## Ce qu'il faut
 
-- Un Raspberry Pi 3 avec son alimentation et une carte microSD.
+- Un Raspberry Pi avec son alimentation et une carte microSD. Un Raspberry
+  Pi 3 suffit.
 - Un afficheur braille qui se branche en USB.
 - Une clé USB par joueur.
 - Pour l'installation seulement : Internet, un clavier et un écran.
+
+Un autre ordinateur sous un Linux de la famille Debian devrait convenir aussi,
+mais seul le Raspberry Pi a été essayé, et c'est seulement là que la carte est
+protégée pour qu'on puisse simplement débrancher.
 
 ## Installer
 
