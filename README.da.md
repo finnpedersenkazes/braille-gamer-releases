@@ -47,16 +47,18 @@ strømmen kan tages når som helst.
 
 ## En licens til hver spiller
 
-En spillers USB-nøgle skal have en licens. En licens gælder for én spiller og
-én USB-nøgle.
+Uden licens kan de to første spil prøves, med eller uden USB-nøgle. En licens
+giver en spiller alle spil, sin egen liste over spil og sit navn i hilsenen.
+Den gælder for én spiller og én USB-nøgle.
 
-1. Sæt USB-nøglen i enheden. Displayet viser `Ingen licens`, og enheden skriver
-   filen `Brailleshell/Licence.md` på nøglen.
+1. Sæt USB-nøglen i enheden. Enheden skriver filen `Brailleshell/Licence.md`
+   på nøglen.
 2. Åbn filen på en computer. Send dens linjer til sælgeren med spillerens navn
    og institutionen udfyldt.
 3. Du modtager den underskrevne licens, nogle få linjer tekst. Gem dem som
    `Brailleshell/Licence.md` på nøglen i stedet for den første fil.
-4. Sæt nøglen i enheden. Den hilser på spilleren ved navn.
+4. Sæt nøglen i enheden. Den hilser på spilleren ved navn, og alle spil er
+   der.
 
 ## Vælg en spillers spil
 
