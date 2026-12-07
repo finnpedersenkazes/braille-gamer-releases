@@ -47,16 +47,18 @@ protected: the power can be taken away at any time.
 
 ## A licence for each player
 
-A player's USB key needs a licence. A licence is made for one player and one USB
-key.
+Without a licence, the first two games are there to try, with or without a USB
+key. A licence gives a player every game, their own list of games and their
+name in the greeting. It is made for one player and one USB key.
 
-1. Put the USB key in the device. The display says `No licence`, and the device
-   writes the file `Brailleshell/Licence.md` on the key.
+1. Put the USB key in the device. The device writes the file
+   `Brailleshell/Licence.md` on the key.
 2. Open that file on any computer. Send its lines to the seller, with the
    player's name and the institution filled in.
 3. You receive the signed licence, a few lines of text. Save them as
    `Brailleshell/Licence.md` on the key, in place of the first file.
-4. Put the key in the device. It greets the player by name.
+4. Put the key in the device. It greets the player by name, and every game is
+   there.
 
 ## Choosing a player's games
 
