@@ -73,7 +73,11 @@ order of the lines is the order of the list.
 - [x] catch
 - [x] repair
 - [ ] jump
+- [x] shut down
 ```
+
+`shut down` is the last entry of the list, after the last game: choosing it
+asks whether to shut the device down. `[ ]` takes it away.
 
 ## Updating
 
