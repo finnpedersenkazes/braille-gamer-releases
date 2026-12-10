@@ -77,7 +77,11 @@ et l'ordre des lignes est l'ordre de la liste.
 - [x] attraper
 - [x] réparer
 - [ ] sauter
+- [x] éteindre
 ```
+
+`éteindre` est la dernière ligne de la liste, après le dernier jeu : la choisir
+demande s'il faut éteindre l'appareil. `[ ]` l'enlève.
 
 ## Mettre à jour
 
