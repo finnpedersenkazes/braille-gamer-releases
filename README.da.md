@@ -75,7 +75,11 @@ linjernes rækkefølge er listens rækkefølge.
 - [x] fang
 - [x] reparer
 - [ ] hop
+- [x] sluk
 ```
+
+`sluk` er listens sidste linje, efter det sidste spil: vælger man den, spørger
+enheden, om den skal slukkes. `[ ]` fjerner den.
 
 ## Opdatering
 
